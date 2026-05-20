@@ -1,0 +1,35 @@
+2026-05-20 12:08:58,926 — INFO — Starting AI clinical coding analysis
+2026-05-20 12:08:58,945 — INFO — Data loaded — 767 records
+2026-05-20 12:08:58,946 — INFO — Flags calculated — 730 records flagged for review
+2026-05-20 12:08:59,249 — INFO — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-05-20 12:08:59,250 — ERROR — Analysis failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbE7P7LbbGjVzdDMB1otm'}
+2026-05-20 12:11:13,353 — INFO — Starting AI clinical coding analysis
+2026-05-20 12:11:13,373 — INFO — Data loaded — 767 records
+2026-05-20 12:11:13,374 — INFO — Flags calculated — 730 records flagged for review
+2026-05-20 12:11:13,762 — INFO — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-05-20 12:11:13,763 — ERROR — Analysis failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbE7Z2ebns7LE9MJzf85C'}
+2026-05-20 12:33:14,392 — INFO — Starting analysis
+2026-05-20 12:33:14,407 — INFO — Data loaded — 767 records
+2026-05-20 12:33:14,408 — INFO — Flags calculated — 730 records flagged
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 1
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 2
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 3
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 4
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 5
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 6
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 7
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 8
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 10
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 11
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 12
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 13
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 14
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 16
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 17
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 18
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 19
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 20
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 21
+2026-05-20 12:33:14,409 — INFO — Analysis complete for DRG 22
+2026-05-20 12:33:14,422 — INFO — Excel saved: output/Coding_Analysis_2026_05_20.xlsx
+2026-05-20 12:33:14,422 — INFO — Analysis completed successfully
